@@ -1,0 +1,18 @@
+# --- Data Manipulation & Math ---
+numpy
+pandas
+
+# --- Image & Video Processing ---
+opencv-python
+matplotlib
+Pillow     #ultralytics richiede Pillow
+
+# --- Domain Specific ---
+SoccerNet
+
+# --- Deep Learning & Tracking (YOLOv8) ---
+ultralytics
+
+# --- Jupyter / VS Code Notebook Support --- 
+ipykernel     
+notebook
